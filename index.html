@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Для самой красивой ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1a0015, #49002e, #16001f);
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    padding: 25px;
+    width: 100%;
+    max-width: 420px;
+}
+
+h1 {
+    font-size: 27px;
+    margin-bottom: 35px;
+}
+
+a {
+    display: inline-block;
+    color: #ff8acb;
+    font-size: 21px;
+    text-decoration: none;
+    padding: 16px 25px;
+    border: 2px solid #ff69b4;
+    border-radius: 30px;
+    box-shadow: 0 0 10px #ff69b4,
+                0 0 25px #ff1493;
+    animation: glow 1.5s infinite alternate;
+    cursor: pointer;
+}
+
+@keyframes glow {
+    from {
+        box-shadow: 0 0 8px #ff69b4;
+    }
+    to {
+        box-shadow: 0 0 25px #ff1493,
+                    0 0 45px #ff69b4;
+    }
+}
+
+#photo {
+    display: none;
+    margin-top: 30px;
+    animation: appear 1s ease;
+}
+
+#photo img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #ff69b4;
+}
+
+#photo h2 {
+    color: #ff9bd5;
+    margin-top: 20px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.hearts {
+    font-size: 25px;
+    margin-top: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>У меня для тебя кое-что есть ❤️</h1>
+
+    <a href="#" onclick="showPhoto(event)">
+        Самый клевый чувак
+    </a>
+
+    <div id="photo">
+        <img src="менчик.jpg" alt="Прикольный парень">
+        <h2>Это ты!хах ❤️</h2>
+        <div class="hearts">💕 💗 💕</div>
+    </div>
+
+</div>
+
+<script>
+function showPhoto(event) {
+    event.preventDefault();
+
+    document.getElementById("photo").style.display = "block";
+}
+</script>
+
+</body>
+</html>
